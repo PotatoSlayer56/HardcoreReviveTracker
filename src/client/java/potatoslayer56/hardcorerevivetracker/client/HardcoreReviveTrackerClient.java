@@ -1,4 +1,4 @@
-package com.example.client;
+package potatoslayer56.hardcorerevivetracker.client;
 
 import net.fabricmc.api.ClientModInitializer;
 
